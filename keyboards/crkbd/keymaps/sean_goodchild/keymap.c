@@ -18,17 +18,25 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
 #include QMK_KEYBOARD_H
-#include "keymap_extras\keymap_uk.h"
 
 #define ALT_Y LALT_T(KC_Y)
 #define ALT_Q LALT_T(KC_Q)
 #define GUI_J LGUI_T(KC_J)
 
+#define UK_BSLS KC_NUBS // (backslash)
+#define UK_HASH KC_NUHS // #
+#define UK_DQUO S(KC_2)    // "
+#define UK_PND  S(KC_3)    // £
+#define UK_EURO ALGR(KC_4)    // €
+#define UK_TILD S(KC_NUHS) // ~
+#define UK_NOT  S(KC_GRV)  // ¬
+#define UK_AT   S(KC_QUOT) // @
+#define UK_COLN S(KC_SCLN) // :
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT_split_3x6_3(
   //,-----------------------------------------------------.                    ,-----------------------------------------------------.
-      KC_ESC,   ALT_Q,    KC_W,    KC_F,    KC_P,    KC_B,                        GUI_J,    KC_L,    KC_U,   ALT_Y, KC_SCLN,  KC_DEL,
+      KC_ESC,    KC_Q,    KC_W,    KC_F,    KC_P,    KC_B,                        GUI_J,    KC_L,    KC_U,   ALT_Y, KC_SCLN,  KC_DEL,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
       KC_TAB,    KC_A,    KC_R,    KC_S,    KC_T,    KC_G,                         KC_M,    KC_N,    KC_E,    KC_I,    KC_O,KC_QUOTE,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
